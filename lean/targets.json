@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-081219-55F6-Hooshmand324iiInfiniteDifferenceLengthOfPowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix an integer $k\\ge 2$ and let $A[k]=\\{k^m:m\\in\\mathbb{N}\\}$, where $\\mathbb{N}$ includes zero. For a set $S\\subseteq\\mathbb{Z}$ define its iterated differences by\n$$\n\\operatorname{Dif}^0(S)=S,\\qquad\n\\operatorname{Dif}^{n+1}(S)=\\{b-a:a,b\\in\\operatorname{Dif}^n(S)\\}.\n$$\nWrite $\\operatorname{Dif}^{\\infty}(S)=\\bigcup_{n\\ge 1}\\operatorname{Dif}^n(S)$. The infinite difference length of $S$ is infinite if every finite iterate, including the zeroth, differs from this union.\n\nFor every $k\\ge 2$, is the infinite difference length of $A[k]$ infinite, and does $\\mathbb{Z}=\\langle A[k]\\rangle^{(\\infty)}$ hold in Hooshmand’s notation? The second clause means that adjoining zero gives\n$$\n\\operatorname{Dif}^{\\infty}(A[k]\\cup\\{0\\})=\\mathbb{Z},\n$$\nand every finite iterate of $A[k]\\cup\\{0\\}$ differs from this union.",
+          "title": "Hooshmand’s Problem 3.24(ii) on the Infinite Difference Length of Fixed-Base Powers",
+          "value": "The question asks whether differences of fixed-base powers reach their eventual union at any finite depth, both for the power set and after adjoining zero."
+        },
+        "zh": {
+          "statement": "任取整数 $k\\ge 2$，令 $A[k]=\\{k^m:m\\in\\mathbb{N}\\}$，其中 $\\mathbb{N}$ 包含零。对集合 $S\\subseteq\\mathbb{Z}$，定义差分迭代\n$$\n\\operatorname{Dif}^0(S)=S,\\qquad\n\\operatorname{Dif}^{n+1}(S)=\\{b-a:a,b\\in\\operatorname{Dif}^n(S)\\}.\n$$\n记 $\\operatorname{Dif}^{\\infty}(S)=\\bigcup_{n\\ge 1}\\operatorname{Dif}^n(S)$。若每个有限次迭代（含第零次）均不等于此并集，则称 $S$ 的无穷差分长度为无穷。\n\n对每个 $k\\ge 2$，$A[k]$ 的无穷差分长度是否为无穷？按 Hooshmand 的记法，是否成立 $\\mathbb{Z}=\\langle A[k]\\rangle^{(\\infty)}$？第二个断言指加入零之后有\n$$\n\\operatorname{Dif}^{\\infty}(A[k]\\cup\\{0\\})=\\mathbb{Z},\n$$\n并且 $A[k]\\cup\\{0\\}$ 的每个有限次差分迭代均不等于此并集。",
+          "title": "Hooshmand 问题 3.24(ii)：固定底数幂集的无穷差分长度",
+          "value": "本题考察固定底数幂集及其加入零后的集合，是否会在某个有限次差分迭代时达到各自的最终并集。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mohammad Hadi Hooshmand"
+        ],
+        "locator": "arXiv:2604.08724v1, Section 3.1, p. 24, Problem 3.24(ii). See Section 1, pp. 1–2, for the definitions.",
+        "path": "README.md",
+        "prior_credit": "Hooshmand posed the general-base question. Lemma 3.23(c) lists the binary case by reference to Example 1.1. Example 1.1 credits the binary counting argument to the discussion cited as [21], where Glorfindel sketches a proof for powers of 2 with positive exponents and zero adjoined.",
+        "revision": "d22a95d6c9a690d15939bcd79efe1def5b467c33",
+        "sha256": "d44b7eef4391b3dd19484b832bd21ebb6548dcc7c77cab4cf626a00b5f768baa"
+      },
+      "state": "preparing",
+      "target_digest": "d3a7af9ec5fc3484461bb42ceff3ab206865c80e25b4241ce0f62656765cd92f"
+    }
+  }
 }
